@@ -1,7 +1,8 @@
 <div align="center">
   <img src="src/assets/icon_master.png" width="96" height="96" alt="内网寻踪 Logo" />
   <h1>内网寻踪 · LAN Finder</h1>
-  <p><b>轻量、美观、零隐私侵扰的 Windows 局域网设备发现与一键连接工具</b></p>
+  <p><b>不必记住任何一个 IP 地址 — 常驻 Windows 系统托盘的一站式局域网设备管理器</b></p>
+  <p>自动发现 NAS、电脑、路由器与智能家居，IP、备注、分类和自定义端口自动本地保存，打开即是设备清单，免背 IP、免重扫，一键直达管理页或远程桌面。无需账号、无需服务器、数据不出本地。</p>
   <p>
     <a href="https://github.com/guobinga/lan-finder/actions/workflows/ci.yml"><img src="https://github.com/guobinga/lan-finder/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0ea5e9?style=flat-square" alt="Windows 10/11" />
