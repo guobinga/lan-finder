@@ -23,9 +23,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run unit tests
+      # GUI layout tests need a real display/DPI and are run locally;
+      # the headless CI runner only runs the non-GUI tests.
+      - name: Run unit tests (non-GUI)
         shell: pwsh
         env:
           PYTHONPATH: ${{ github.workspace }}\src
         run: |
-          python -m unittest discover -s tests -p "test_*.py" -v
+          python tests/run_ci.py
